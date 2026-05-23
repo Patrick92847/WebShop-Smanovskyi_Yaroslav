@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/reset.css" />
+    <link rel="stylesheet" href="./css/general.css" />
+    <link rel="stylesheet" href="./css/contact.css" />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    />
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script type="module" src="./js/contact.js"></script>
+    <title>Contact</title>
+  </head>
+
+  <body>
+    <header>
+      <img
+        class="logoImg"
+        src="./assets/images/LevelUp_Logo.png"
+        alt="Logo van mijn webshop"
+      />
+
+      <nav>
+        <ul>
+          <li><a href="./index.html">HOME</a></li>
+          <li><a href="./shop.html">SHOP</a></li>
+          <li>
+            <a href="./contact.html" class="this_page">CONTACT</a>
+          </li>
+        </ul>
+
+        <form action="/search" method="get">
+          <input
+            type="text"
+            name="query"
+            placeholder="search..."
+            class="search"
+          />
+          <button type="submit" class="button-search">🔍</button>
+        </form>
+      </nav>
+    </header>
+
+    <main>
+      <div class="contact-page">
+        <div id="map" class="map"></div>
+
+        <section class="contact-form-section">
+          <h1>
+            Questions or <br />
+            Curiosities?
+          </h1>
+
+          <p>
+            Fill out the form below, and let the magic of guidance lead you. I’m
+            here to help unravel the mysteries of your adventuring needs!
+          </p>
+
+          <form class="contact-form">
+            <input id="name" type="text" placeholder="Your name" required />
+
+            <input id="email" type="email" placeholder="Your e-mail" required />
+
+            <select
+              id="person"
+              placeholder="Who do you want to contact?"
+              required
+            >
+              <option value="">Choose a person</option>
+              <option value="builder">Website Builder</option>
+              <option value="manager">Shop Manager</option>
+            </select>
+
+            <textarea
+              id="message"
+              placeholder="Write your message here..."
+              required
+            ></textarea>
+
+            <button type="submit" class="button">Send Message</button>
+          </form>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <p class="space"></p>
+      <p class="center">LevelUp Industry, gemaakt door Marian</p>
+    </footer>
+  </body>
+</html>
